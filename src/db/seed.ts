@@ -114,8 +114,7 @@ export const DEFAULT_CONTENT: Record<string, string> = {
   "ceo.github": "",
   "ceo.facebook": "",
   "ceo.instagram": "",
-  "ceo.photo":
-    "https://res.cloudinary.com/aznpcrnw/image/upload/f_auto,q_auto,w_1200/v1796392849/WhatsApp_Image_2026-12-03_at_11.17.42_PM.jpg",
+  "ceo.photo": "/images/ceo.jpg",
 
   "seo.siteTitle": "SENVORA Technologies — Secure. Build. Innovate.",
   "seo.defaultDescription":

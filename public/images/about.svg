@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="paper" x1="80" y1="56" x2="1110" y2="843" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fcff"/>
+      <stop offset="1" stop-color="#e7f2f8"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="600" y1="286" x2="600" y2="636" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00C9E8"/>
+      <stop offset="1" stop-color="#087b9a"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#5d8aa4" stroke-opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" rx="34" fill="url(#paper)"/>
+  <rect width="1200" height="900" rx="34" fill="url(#grid)"/>
+  <circle cx="600" cy="465" r="268" stroke="#00C9E8" stroke-opacity=".15" stroke-width="2"/>
+  <circle cx="600" cy="465" r="208" stroke="#00C9E8" stroke-opacity=".2" stroke-width="2" stroke-dasharray="5 13"/>
+  <path d="M211 231h234m310 0h234M211 699h234m310 0h234" stroke="#8badbf" stroke-width="2"/>
+  <path d="M328 231v83m544-83v83M328 616v83m544-83v83" stroke="#8badbf" stroke-width="2"/>
+  <rect x="135" y="168" width="193" height="126" rx="15" fill="#fff" stroke="#c9dce6" stroke-width="2"/>
+  <circle cx="172" cy="210" r="15" fill="#e6fafd"/>
+  <path d="M166 210h12m-6-6v12" stroke="#008cae" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="197" y="214" fill="#101827" font-family="Arial,sans-serif" font-size="15" font-weight="700">SECURE DESIGN</text>
+  <path d="M160 246h137m-137 16h92" stroke="#a9bdca" stroke-width="6" stroke-linecap="round"/>
+  <rect x="872" y="168" width="193" height="126" rx="15" fill="#fff" stroke="#c9dce6" stroke-width="2"/>
+  <circle cx="909" cy="210" r="15" fill="#e6fafd"/>
+  <path d="M902 212c4-8 10-8 14 0m-7-8v13" stroke="#008cae" stroke-width="2" stroke-linecap="round"/>
+  <text x="934" y="214" fill="#101827" font-family="Arial,sans-serif" font-size="15" font-weight="700">ENGINEERING</text>
+  <path d="M897 246h137m-137 16h92" stroke="#a9bdca" stroke-width="6" stroke-linecap="round"/>
+  <rect x="135" y="636" width="193" height="126" rx="15" fill="#fff" stroke="#c9dce6" stroke-width="2"/>
+  <circle cx="172" cy="678" r="15" fill="#e6fafd"/>
+  <path d="M165 678h14m-7-7v14" stroke="#008cae" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="197" y="682" fill="#101827" font-family="Arial,sans-serif" font-size="15" font-weight="700">CLEAR REPORTS</text>
+  <path d="M160 714h137m-137 16h92" stroke="#a9bdca" stroke-width="6" stroke-linecap="round"/>
+  <rect x="872" y="636" width="193" height="126" rx="15" fill="#fff" stroke="#c9dce6" stroke-width="2"/>
+  <circle cx="909" cy="678" r="15" fill="#e6fafd"/>
+  <path d="M902 680h14m-7-7v14" stroke="#008cae" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="934" y="682" fill="#101827" font-family="Arial,sans-serif" font-size="15" font-weight="700">SUPPORT</text>
+  <path d="M897 714h137m-137 16h92" stroke="#a9bdca" stroke-width="6" stroke-linecap="round"/>
+  <path d="m600 259 155 59v139c0 104-64 176-155 222-91-46-155-118-155-222V318l155-59Z" fill="url(#shield)" stroke="#fff" stroke-width="8"/>
+  <path d="M600 305v326c68-39 113-95 113-174V346l-113-41Z" fill="#101827" fill-opacity=".08"/>
+  <path d="m535 461 43 43 91-99" stroke="#fff" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="600" cy="465" r="10" fill="#fff"/>
+  <text x="600" y="825" fill="#446175" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" text-anchor="middle">SECURE  ·  BUILD  ·  INNOVATE</text>
+</svg>

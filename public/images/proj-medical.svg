@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="79" y1="54" x2="1100" y2="843" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e9f8fb"/>
+      <stop offset="1" stop-color="#d6e8f0"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" stroke="#63879a" stroke-opacity=".1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="900" rx="28" fill="url(#grid)"/>
+  <rect x="119" y="102" width="962" height="696" rx="20" fill="#f9fcfd" stroke="#b6cbd6" stroke-width="2"/>
+  <path d="M139 102h922a20 20 0 0 1 20 20v72H119v-72a20 20 0 0 1 20-20Z" fill="#15293c"/>
+  <circle cx="159" cy="140" r="7" fill="#00c9e8"/>
+  <text x="185" y="146" fill="#f2fbfd" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">RXLEDGER  /  INVENTORY</text>
+  <rect x="847" y="122" width="202" height="39" rx="19" fill="#24394c"/>
+  <circle cx="870" cy="141" r="5" fill="#6fe0b0"/>
+  <text x="885" y="146" fill="#d9e8ef" font-family="Arial,sans-serif" font-size="11">STORE CONNECTED</text>
+  <rect x="147" y="220" width="193" height="548" rx="12" fill="#eaf1f4"/>
+  <text x="173" y="265" fill="#101827" font-family="Arial,sans-serif" font-size="14" font-weight="700">Store overview</text>
+  <rect x="162" y="287" width="163" height="43" rx="8" fill="#d8f6fa"/>
+  <circle cx="185" cy="308" r="5" fill="#00a7c3"/>
+  <text x="203" y="313" fill="#087c94" font-family="Arial,sans-serif" font-size="12">Inventory</text>
+  <circle cx="185" cy="364" r="5" fill="#9aabb5"/><text x="203" y="369" fill="#617482" font-family="Arial,sans-serif" font-size="12">Expiry tracker</text>
+  <circle cx="185" cy="414" r="5" fill="#9aabb5"/><text x="203" y="419" fill="#617482" font-family="Arial,sans-serif" font-size="12">Suppliers</text>
+  <circle cx="185" cy="464" r="5" fill="#9aabb5"/><text x="203" y="469" fill="#617482" font-family="Arial,sans-serif" font-size="12">Billing</text>
+  <text x="378" y="251" fill="#101827" font-family="Arial,sans-serif" font-size="24" font-weight="700">Inventory control</text>
+  <text x="378" y="279" fill="#788b99" font-family="Arial,sans-serif" font-size="12">Stock, batches and expiry at a glance</text>
+  <rect x="378" y="306" width="202" height="108" rx="11" fill="#fff" stroke="#d7e2e8"/>
+  <text x="400" y="338" fill="#7b8e9b" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">ACTIVE ITEMS</text>
+  <text x="400" y="379" fill="#101827" font-family="Arial,sans-serif" font-size="27" font-weight="700">1,284</text>
+  <rect x="597" y="306" width="202" height="108" rx="11" fill="#fff" stroke="#d7e2e8"/>
+  <text x="619" y="338" fill="#7b8e9b" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">LOW STOCK</text>
+  <text x="619" y="379" fill="#b97828" font-family="Arial,sans-serif" font-size="27" font-weight="700">12</text>
+  <rect x="816" y="306" width="233" height="108" rx="11" fill="#fff" stroke="#d7e2e8"/>
+  <text x="838" y="338" fill="#7b8e9b" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">EXPIRING SOON</text>
+  <text x="838" y="379" fill="#b05f57" font-family="Arial,sans-serif" font-size="27" font-weight="700">07</text>
+  <rect x="378" y="436" width="671" height="313" rx="11" fill="#fff" stroke="#d7e2e8"/>
+  <text x="404" y="475" fill="#101827" font-family="Arial,sans-serif" font-size="14" font-weight="700">Batch monitoring</text>
+  <text x="1021" y="475" fill="#81929f" font-family="Arial,sans-serif" font-size="11" text-anchor="end">UPDATED TODAY</text>
+  <path d="M403 497h620" stroke="#e2eaf0"/>
+  <text x="406" y="530" fill="#7c8f9c" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">PRODUCT</text>
+  <text x="698" y="530" fill="#7c8f9c" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">BATCH</text>
+  <text x="835" y="530" fill="#7c8f9c" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">STOCK</text>
+  <text x="1006" y="530" fill="#7c8f9c" font-family="Arial,sans-serif" font-size="10" letter-spacing="1" text-anchor="end">EXPIRY</text>
+  <path d="M403 548h620M403 598h620M403 648h620M403 698h620" stroke="#e7edf1"/>
+  <rect x="405" y="562" width="28" height="27" rx="6" fill="#e5f8fb"/>
+  <path d="M419 568v15m-7-7h14" stroke="#008da8" stroke-width="3" stroke-linecap="round"/>
+  <text x="445" y="580" fill="#263b4d" font-family="Arial,sans-serif" font-size="12">Vitamin tablets</text>
+  <text x="698" y="580" fill="#536a7b" font-family="Arial,sans-serif" font-size="12">B-241</text>
+  <text x="835" y="580" fill="#263b4d" font-family="Arial,sans-serif" font-size="12">84 units</text>
+  <rect x="927" y="560" width="80" height="28" rx="14" fill="#e7f7ef"/>
+  <text x="967" y="578" fill="#18855f" font-family="Arial,sans-serif" font-size="10" text-anchor="middle">IN DATE</text>
+  <rect x="405" y="612" width="28" height="27" rx="6" fill="#e5f8fb"/>
+  <path d="M419 618v15m-7-7h14" stroke="#008da8" stroke-width="3" stroke-linecap="round"/>
+  <text x="445" y="630" fill="#263b4d" font-family="Arial,sans-serif" font-size="12">Pain relief syrup</text>
+  <text x="698" y="630" fill="#536a7b" font-family="Arial,sans-serif" font-size="12">C-118</text>
+  <text x="835" y="630" fill="#263b4d" font-family="Arial,sans-serif" font-size="12">23 units</text>
+  <rect x="927" y="610" width="80" height="28" rx="14" fill="#fff2e4"/>
+  <text x="967" y="628" fill="#a65c19" font-family="Arial,sans-serif" font-size="10" text-anchor="middle">60 DAYS</text>
+  <rect x="405" y="662" width="28" height="27" rx="6" fill="#e5f8fb"/>
+  <path d="M419 668v15m-7-7h14" stroke="#008da8" stroke-width="3" stroke-linecap="round"/>
+  <text x="445" y="680" fill="#263b4d" font-family="Arial,sans-serif" font-size="12">First aid supplies</text>
+  <text x="698" y="680" fill="#536a7b" font-family="Arial,sans-serif" font-size="12">A-506</text>
+  <text x="835" y="680" fill="#263b4d" font-family="Arial,sans-serif" font-size="12">56 units</text>
+  <rect x="927" y="660" width="80" height="28" rx="14" fill="#e7f7ef"/>
+  <text x="967" y="678" fill="#18855f" font-family="Arial,sans-serif" font-size="10" text-anchor="middle">IN DATE</text>
+</svg>

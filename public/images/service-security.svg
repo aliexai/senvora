@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="91" y1="50" x2="1096" y2="852" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101827"/>
+      <stop offset="1" stop-color="#173d52"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="600" y1="250" x2="600" y2="685" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#52e4f7"/>
+      <stop offset="1" stop-color="#0098b5"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#9fe7ef" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="900" rx="28" fill="url(#grid)"/>
+  <circle cx="600" cy="450" r="301" stroke="#65deed" stroke-opacity=".14" stroke-width="2"/>
+  <circle cx="600" cy="450" r="237" stroke="#65deed" stroke-opacity=".2" stroke-width="2" stroke-dasharray="5 12"/>
+  <path d="M254 450h109m474 0h109M600 173v72m0 410v72" stroke="#5ad6e7" stroke-opacity=".48" stroke-width="3"/>
+  <rect x="430" y="195" width="340" height="512" rx="42" fill="#a9c6d4" fill-opacity=".18"/>
+  <rect x="446" y="211" width="308" height="480" rx="32" fill="#f7fbfc"/>
+  <rect x="466" y="253" width="268" height="378" rx="19" fill="#eaf4f7"/>
+  <rect x="538" y="226" width="124" height="11" rx="5.5" fill="#74909e"/>
+  <rect x="483" y="276" width="234" height="62" rx="11" fill="#172b3d"/>
+  <circle cx="511" cy="307" r="10" fill="#00c9e8"/>
+  <text x="533" y="303" fill="#f0fafc" font-family="Arial,sans-serif" font-size="12" font-weight="700">DEVICE CHECK</text>
+  <text x="533" y="321" fill="#9ab2c0" font-family="Arial,sans-serif" font-size="10">SECURE CONNECTION</text>
+  <path d="m548 436 36-32 31 17 42-46" stroke="#00a9c5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M494 479h188m-188 20h142" stroke="#a5bbc7" stroke-width="7" stroke-linecap="round"/>
+  <rect x="493" y="529" width="189" height="74" rx="12" fill="#fff"/>
+  <circle cx="526" cy="565" r="17" fill="#e5f8fb"/>
+  <path d="m518 565 6 6 11-13" stroke="#008ea9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="555" y="560" fill="#263b4d" font-family="Arial,sans-serif" font-size="11" font-weight="700">POLICY VERIFIED</text>
+  <text x="555" y="579" fill="#748a98" font-family="Arial,sans-serif" font-size="10">No critical issues</text>
+  <path d="m600 357 101 38v91c0 82-47 142-101 176-54-34-101-94-101-176v-91l101-38Z" fill="url(#shield)" stroke="#f4fdff" stroke-width="8"/>
+  <path d="m555 488 31 31 62-67" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="600" cy="450" r="8" fill="#dffaff"/>
+</svg>

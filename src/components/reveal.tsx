@@ -22,10 +22,10 @@ export function Reveal({ children, delay = 0, y = 20, className = "", once = tru
   return (
     <Tag
       className={className}
-      initial={reduce ? { opacity: 1 } : { opacity: 0, y }}
+      initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once, margin: "-70px" }}
-      transition={{ duration: 0.7, delay, ease: EASE }}
+      transition={{ duration: reduce ? 0 : 0.7, delay: reduce ? 0 : delay, ease: EASE }}
     >
       {children}
     </Tag>
@@ -38,10 +38,10 @@ export function DrawRule({ className = "", delay = 0 }: { className?: string; de
   return (
     <motion.div
       className={`h-px w-full origin-left bg-line ${className}`}
-      initial={reduce ? { scaleX: 1 } : { scaleX: 0 }}
+      initial={{ scaleX: 0 }}
       whileInView={{ scaleX: 1 }}
       viewport={{ once: true, margin: "-60px" }}
-      transition={{ duration: 0.9, delay, ease: EASE }}
+      transition={{ duration: reduce ? 0 : 0.9, delay: reduce ? 0 : delay, ease: EASE }}
     />
   );
 }
