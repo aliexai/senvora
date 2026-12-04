@@ -135,11 +135,11 @@ export default async function HomePage() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/images/hero.jpg"
-                  alt="Laptop displaying a security operations dashboard on a clean white desk"
+                  alt="Illustration of a security operations dashboard"
                   className="h-full w-full object-cover"
                   loading="eager"
-                  width={1536}
-                  height={1024}
+                  width={1200}
+                  height={900}
                 />
                 <div className="absolute inset-0 bg-gradient-to-tr from-panel/25 via-transparent to-transparent" aria-hidden />
               </div>

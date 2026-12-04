@@ -131,6 +131,9 @@ export const DEFAULT_SETTINGS: Record<string, string> = {
   "settings.contactFormEnabled": "true",
 };
 
+const LEGACY_CEO_PHOTO =
+  "https://res.cloudinary.com/aznpcrnw/image/upload/f_auto,q_auto,w_1200/v1796392849/WhatsApp_Image_2026-12-03_at_11.17.42_PM.jpg";
+
 /* ------------------------------------------------------------------ */
 /* Default services                                                    */
 /* ------------------------------------------------------------------ */
@@ -452,12 +455,12 @@ async function runSeed() {
       if (!existing.has(key)) await db.insert(siteContent).values({ key, value }).onConflictDoNothing();
     }
 
-    // Replace only the original placeholder portrait on existing installations.
+    // Replace the former remote default without overwriting an admin-selected portrait.
     const savedPhoto = await db.select({ value: siteContent.value }).from(siteContent).where(eq(siteContent.key, "ceo.photo")).limit(1);
-    if (savedPhoto[0]?.value === "/images/ceo.jpg") {
+    if (savedPhoto[0]?.value === LEGACY_CEO_PHOTO) {
       await db
         .update(siteContent)
-        .set({ value: DEFAULT_CONTENT["ceo.photo"], updatedAt: new Date() })
+        .set({ value: "/images/ceo.jpg", updatedAt: new Date() })
         .where(eq(siteContent.key, "ceo.photo"));
     }
   }

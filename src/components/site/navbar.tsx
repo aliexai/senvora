@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import Logo from "@/components/logo";
+import { useHydrated } from "@/lib/use-hydrated";
 
 const LINKS = [
   { href: "/", label: "Home" },
@@ -17,8 +18,13 @@ const LINKS = [
 
 export default function Navbar() {
   const pathname = usePathname();
-  const [open, setOpen] = useState(false);
+  const [menu, setMenu] = useState<{ pathname: string; open: boolean }>({
+    pathname: "",
+    open: false,
+  });
+  const open = menu.pathname === pathname && menu.open;
   const [scrolled, setScrolled] = useState(false);
+  const clientPathname = useHydrated() ? pathname : null;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -26,8 +32,6 @@ export default function Navbar() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-
-  useEffect(() => setOpen(false), [pathname]);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -49,7 +53,9 @@ export default function Navbar() {
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">
           {LINKS.map((l) => {
-            const active = l.href === "/" ? pathname === "/" : pathname.startsWith(l.href);
+            const active =
+              clientPathname !== null &&
+              (l.href === "/" ? clientPathname === "/" : clientPathname.startsWith(l.href));
             return (
               <Link
                 key={l.href}
@@ -77,7 +83,12 @@ export default function Navbar() {
         <button
           type="button"
           className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-line text-ink lg:hidden"
-          onClick={() => setOpen((v) => !v)}
+          onClick={() =>
+            setMenu((current) => ({
+              pathname,
+              open: current.pathname === pathname ? !current.open : true,
+            }))
+          }
           aria-expanded={open}
           aria-controls="mobile-nav"
           aria-label={open ? "Close menu" : "Open menu"}
@@ -90,7 +101,9 @@ export default function Navbar() {
         <div id="mobile-nav" className="border-t border-line bg-white lg:hidden">
           <nav className="container-x flex flex-col py-3" aria-label="Mobile">
             {LINKS.map((l) => {
-              const active = l.href === "/" ? pathname === "/" : pathname.startsWith(l.href);
+              const active =
+                clientPathname !== null &&
+                (l.href === "/" ? clientPathname === "/" : clientPathname.startsWith(l.href));
               return (
                 <Link
                   key={l.href}

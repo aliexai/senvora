@@ -14,6 +14,7 @@ import {
   ShieldCheck,
   UserRound,
 } from "lucide-react";
+import { useHydrated } from "@/lib/use-hydrated";
 
 const NAV = [
   { href: "/admin", label: "Dashboard", icon: LayoutDashboard, exact: true },
@@ -27,6 +28,7 @@ const NAV = [
 
 export default function AdminSidebar({ name, email }: { name: string; email: string }) {
   const pathname = usePathname();
+  const clientPathname = useHydrated() ? pathname : null;
 
   return (
     <aside className="flex w-full shrink-0 flex-col border-b border-white/10 bg-panel text-white md:min-h-screen md:w-64 md:border-r md:border-b-0">
@@ -45,7 +47,11 @@ export default function AdminSidebar({ name, email }: { name: string; email: str
         aria-label="Admin"
       >
         {NAV.map((item) => {
-          const active = item.exact ? pathname === item.href : pathname.startsWith(item.href);
+          const active =
+            clientPathname !== null &&
+            (item.exact
+              ? clientPathname === item.href
+              : clientPathname.startsWith(item.href));
           return (
             <Link
               key={item.href}

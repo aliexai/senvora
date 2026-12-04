@@ -73,7 +73,7 @@ export default async function AboutPage() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/images/about.jpg"
-                  alt="Engineers reviewing interface and code layouts in a bright SENVORA workspace"
+                  alt="Illustration of secure software systems connected through a central shield"
                   className="h-full w-full object-cover"
                   loading="lazy"
                 />
